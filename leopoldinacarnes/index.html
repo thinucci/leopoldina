@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leopoldina Carnes — Açougue Artesanal</title>
+  <meta name="description" content="Cortes frescos selecionados para a sua mesa. Qualidade garantida e entrega rápida." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo">
+        <span class="logo-text">Leopoldina <span class="logo-accent">Carnes</span></span>
+      </a>
+      <nav class="navbar__links" aria-label="Navegação principal">
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="https://wa.me/55XXXXXXXXXXX?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido."
+         class="btn btn--primary navbar__cta"
+         target="_blank" rel="noopener"
+         aria-label="Fazer pedido pelo WhatsApp">
+        Fazer Pedido
+      </a>
+      <button class="navbar__toggle" aria-label="Abrir menu" id="menuToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="navbar__mobile" id="mobileMenu" aria-label="Navegação mobile">
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#contato">Contato</a>
+      <a href="https://wa.me/55XXXXXXXXXXX?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido."
+         class="btn btn--primary" target="_blank" rel="noopener">
+        Fazer Pedido
+      </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__stripe" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content fade-in">
+          <h1 class="hero__title">
+            Carnes de <span class="text-accent">Qualidade,</span><br>
+            Entrega <span class="text-accent">Rápida</span>
+          </h1>
+          <p class="hero__subtitle">Cortes frescos selecionados para a sua mesa, todo dia.</p>
+          <div class="hero__actions">
+            <a href="https://wa.me/55XXXXXXXXXXX?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido."
+               class="btn btn--primary btn--lg"
+               target="_blank" rel="noopener"
+               aria-label="Fazer pedido pelo WhatsApp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              Fazer Pedido
+            </a>
+            <a href="#produtos" class="btn btn--outline btn--lg">Ver Produtos</a>
+          </div>
+        </div>
+        <div class="hero__image fade-in fade-in--delay">
+          <img src="img/churrasco.jpg" alt="Churrasco de qualidade Leopoldina Carnes" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIFERENCIAIS ===== -->
+    <section class="diferenciais" id="diferenciais">
+      <div class="container">
+        <h2 class="section-title fade-in">Por que escolher a <span class="text-accent">Leopoldina?</span></h2>
+        <div class="cards-grid">
+
+          <article class="card fade-in">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+            </div>
+            <h3>Qualidade Garantida</h3>
+            <p>Cortes selecionados diariamente com rigoroso controle de frescor e procedência.</p>
+          </article>
+
+          <article class="card fade-in">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 6l9-4 9 4v6c0 5-4 9-9 11C7 21 3 17 3 12V6z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3>Cortes Frescos</h3>
+            <p>Açougue próprio com carnes resfriadas, direto do frigorífico para a sua mesa.</p>
+          </article>
+
+          <article class="card fade-in">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <h3>Entrega Rápida</h3>
+            <p>Peça pelo WhatsApp e receba na sua porta em até 1 hora, sem complicação.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUTOS ===== -->
+    <section class="produtos" id="produtos">
+      <div class="container">
+        <h2 class="section-title fade-in">Nossos <span class="text-accent">Cortes</span></h2>
+        <p class="section-subtitle fade-in">Seleção especial para o seu churrasco perfeito</p>
+        <div class="produtos-grid">
+
+          <article class="produto-card fade-in">
+            <div class="produto-card__img-wrap">
+              <img src="img/churrasco.jpg" alt="Picanha bovina" />
+              <span class="badge badge--destaque">Mais Pedido</span>
+            </div>
+            <div class="produto-card__body">
+              <h3>Picanha</h3>
+              <p>Macia e suculenta, perfeita para o churrasco em família.</p>
+              <div class="produto-card__footer">
+                <span class="preco">Consulte</span>
+                <a href="https://wa.me/55XXXXXXXXXXX?text=Olá!%20Quero%20pedir%20Picanha."
+                   class="btn btn--primary btn--sm" target="_blank" rel="noopener"
+                   aria-label="Pedir Picanha pelo WhatsApp">
+                  Pedir agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="produto-card fade-in">
+            <div class="produto-card__img-wrap">
+              <img src="img/churrasco2.png" alt="Costela bovina" />
+              <span class="badge badge--promo">Promoção</span>
+            </div>
+            <div class="produto-card__body">
+              <h3>Costela</h3>
+              <p>Lenta no bafo ou na grelha, uma explosão de sabor a cada mordida.</p>
+              <div class="produto-card__footer">
+                <span class="preco">Consulte</span>
+                <a href="https://wa.me/55XXXXXXXXXXX?text=Olá!%20Quero%20pedir%20Costela."
+                   class="btn btn--primary btn--sm" target="_blank" rel="noopener"
+                   aria-label="Pedir Costela pelo WhatsApp">
+                  Pedir agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="produto-card fade-in">
+            <div class="produto-card__img-wrap">
+              <img src="img/churrasco.jpg" alt="Fraldinha bovina" />
+            </div>
+            <div class="produto-card__body">
+              <h3>Fraldinha</h3>
+              <p>Corte versátil de sabor intenso, ótima na churrasqueira ou na frigideira.</p>
+              <div class="produto-card__footer">
+                <span class="preco">Consulte</span>
+                <a href="https://wa.me/55XXXXXXXXXXX?text=Olá!%20Quero%20pedir%20Fraldinha."
+                   class="btn btn--primary btn--sm" target="_blank" rel="noopener"
+                   aria-label="Pedir Fraldinha pelo WhatsApp">
+                  Pedir agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="produto-card fade-in">
+            <div class="produto-card__img-wrap">
+              <img src="img/churrasco2.png" alt="Maminha bovina" />
+              <span class="badge badge--novo">Novidade</span>
+            </div>
+            <div class="produto-card__body">
+              <h3>Maminha</h3>
+              <p>Macia e de sabor suave, agrada a todos os paladares na brasa.</p>
+              <div class="produto-card__footer">
+                <span class="preco">Consulte</span>
+                <a href="https://wa.me/55XXXXXXXXXXX?text=Olá!%20Quero%20pedir%20Maminha."
+                   class="btn btn--primary btn--sm" target="_blank" rel="noopener"
+                   aria-label="Pedir Maminha pelo WhatsApp">
+                  Pedir agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="produto-card fade-in">
+            <div class="produto-card__img-wrap">
+              <img src="img/churrasco.jpg" alt="Alcatra bovina" />
+            </div>
+            <div class="produto-card__body">
+              <h3>Alcatra</h3>
+              <p>Clássico do churrasco brasileiro, nobre e sempre presente nas mesas.</p>
+              <div class="produto-card__footer">
+                <span class="preco">Consulte</span>
+                <a href="https://wa.me/55XXXXXXXXXXX?text=Olá!%20Quero%20pedir%20Alcatra."
+                   class="btn btn--primary btn--sm" target="_blank" rel="noopener"
+                   aria-label="Pedir Alcatra pelo WhatsApp">
+                  Pedir agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="produto-card fade-in">
+            <div class="produto-card__img-wrap">
+              <img src="img/churrasco2.png" alt="Contrafilé bovino" />
+            </div>
+            <div class="produto-card__body">
+              <h3>Contrafilé</h3>
+              <p>Sabor marcante e textura firme, ideal para bifes e assados.</p>
+              <div class="produto-card__footer">
+                <span class="preco">Consulte</span>
+                <a href="https://wa.me/55XXXXXXXXXXX?text=Olá!%20Quero%20pedir%20Contrafilé."
+                   class="btn btn--primary btn--sm" target="_blank" rel="noopener"
+                   aria-label="Pedir Contrafilé pelo WhatsApp">
+                  Pedir agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="contato" id="contato">
+      <div class="contato__glow" aria-hidden="true"></div>
+      <div class="container contato__inner">
+
+        <div class="contato__form-wrap fade-in">
+          <h2 class="section-title">Faça Seu <span class="text-accent">Pedido</span></h2>
+          <p class="section-subtitle">Entre em contato e receba seu pedido em casa</p>
+          <form class="contato__form" id="contatoForm" novalidate>
+            <div class="form-group">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Qual corte você deseja? Quantidade?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg btn--full">Enviar Mensagem</button>
+          </form>
+        </div>
+
+        <div class="contato__whatsapp fade-in fade-in--delay">
+          <div class="wa-card">
+            <div class="wa-card__icon" aria-hidden="true">
+              <svg width="56" height="56" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+            </div>
+            <h3>Prefere o WhatsApp?</h3>
+            <p>Atendimento rápido e direto. Mande sua mensagem agora e receba em casa.</p>
+            <a href="https://wa.me/55XXXXXXXXXXX?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido."
+               class="btn btn--whatsapp btn--lg"
+               target="_blank" rel="noopener"
+               aria-label="Pedir pelo WhatsApp">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              Pedir pelo WhatsApp
+            </a>
+            <div class="wa-card__info">
+              <p><strong>Horário de atendimento:</strong></p>
+              <p>Seg – Sáb: 7h às 19h</p>
+              <p>Dom: 7h às 13h</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo-text logo-text--lg">Leopoldina <span class="logo-accent">Carnes</span></span>
+        <p>Qualidade e frescor para a sua mesa.</p>
+      </div>
+      <div class="footer__info">
+        <h4>Endereço</h4>
+        <p>Rua das Carnes, 123<br>Leopoldina – MG</p>
+      </div>
+      <div class="footer__info">
+        <h4>Horário</h4>
+        <p>Seg – Sáb: 7h às 19h<br>Dom: 7h às 13h</p>
+      </div>
+      <div class="footer__social">
+        <h4>Redes Sociais</h4>
+        <div class="social-links">
+          <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram da Leopoldina Carnes">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+            </svg>
+            Instagram
+          </a>
+          <a href="https://wa.me/55XXXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp da Leopoldina Carnes">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Leopoldina Carnes. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
